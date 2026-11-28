@@ -140,7 +140,7 @@
  "CMM": [],
  "CNEW": [],
  "CNU": [
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -1.8}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -1.9}"
  ],
  "COH": [],
  "COL": [],
@@ -365,7 +365,7 @@
  "IEU": [],
  "IFRA": [],
  "IFT": [
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -1.9}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -2.0}"
  ],
  "IGB": [],
  "IGO": [],
@@ -663,24 +663,30 @@
  ],
  "MCY": [],
  "MEM": [
-  "bad tick 2008-01-21 16.09 (prev 11.42) replaced",
-  "bad tick 2017-05-15 0.008995 (prev 0.01799) replaced",
-  "bad tick 2017-06-13 0.01799 (prev 0.008995) replaced",
-  "bad tick 2017-11-09 0.02699 (prev 0.01799) replaced",
-  "bad tick 2017-11-10 0.02699 (prev 0.01799) replaced",
-  "bad tick 2017-11-13 0.02699 (prev 0.01799) replaced",
-  "bad tick 2017-11-30 0.04048 (prev 0.02699) replaced",
-  "bad tick 2018-01-31 0.01349 (prev 0.02699) replaced",
-  "bad tick 2018-02-20 0.02024 (prev 0.01349) replaced",
-  "bad tick 2018-04-11 0.01349 (prev 0.02699) replaced",
-  "bad tick 2018-04-18 0.02024 (prev 0.01349) replaced",
-  "bad tick 2018-04-19 0.02024 (prev 0.01349) replaced",
-  "bad tick 2018-04-24 0.02699 (prev 0.01349) replaced",
-  "bad tick 2018-07-26 0.02024 (prev 0.01349) replaced"
+  "bad tick 2008-01-21 155.2 (prev 110.1) replaced",
+  "bad tick 2015-06-02 2.385 (prev 3.976) replaced",
+  "bad tick 2017-05-15 0.08674 (prev 0.1735) replaced",
+  "bad tick 2017-06-13 0.1735 (prev 0.08674) replaced",
+  "bad tick 2017-11-09 0.2602 (prev 0.1735) replaced",
+  "bad tick 2017-11-10 0.2602 (prev 0.1735) replaced",
+  "bad tick 2017-11-13 0.2602 (prev 0.1735) replaced",
+  "bad tick 2017-11-30 0.3903 (prev 0.2602) replaced",
+  "bad tick 2017-12-11 0.1301 (prev 0.2602) replaced",
+  "bad tick 2017-12-12 0.1301 (prev 0.2602) replaced",
+  "bad tick 2017-12-13 0.1301 (prev 0.2602) replaced",
+  "bad tick 2017-12-20 0.1301 (prev 0.2602) replaced",
+  "bad tick 2017-12-21 0.1301 (prev 0.2602) replaced",
+  "bad tick 2018-01-19 0.1301 (prev 0.2602) replaced",
+  "bad tick 2018-01-31 0.1301 (prev 0.2602) replaced",
+  "bad tick 2018-04-11 0.1301 (prev 0.2602) replaced",
+  "bad tick 2018-04-18 0.1952 (prev 0.1301) replaced",
+  "bad tick 2018-04-19 0.1952 (prev 0.1301) replaced",
+  "bad tick 2018-04-24 0.2602 (prev 0.1301) replaced",
+  "bad tick 2018-07-26 0.1952 (prev 0.1301) replaced"
  ],
  "MEZ": [
   "distribution 2015-09-28 11.65 is 600% of price \u2014 dropped as a data error",
-  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2014: -2.3, 2015: 129.1}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2014: -2.4, 2015: 129.1}"
  ],
  "MFF": [],
  "MFOA": [],
@@ -904,7 +910,7 @@
  "SOL": [],
  "SPHX": [],
  "SPK": [
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2014: -1.7}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2014: -1.8}"
  ],
  "SPY": [],
  "SRG": [],
@@ -1104,11 +1110,11 @@
  "YMAX": [],
  "ZILR": [],
  "ZIP": [
-  "bad tick 2014-03-24 0.3313 (prev 0.1988) replaced",
-  "bad tick 2014-03-25 0.2981 (prev 0.1988) replaced",
-  "bad tick 2014-03-26 0.2981 (prev 0.1988) replaced",
-  "bad tick 2014-07-30 0.1468 (prev 0.08154) replaced",
-  "bad tick 2014-07-31 0.1142 (prev 0.08154) replaced"
+  "bad tick 2014-03-24 1.656 (prev 0.9937) replaced",
+  "bad tick 2014-03-25 1.491 (prev 0.9937) replaced",
+  "bad tick 2014-03-26 1.491 (prev 0.9937) replaced",
+  "bad tick 2014-07-30 0.7338 (prev 0.4077) replaced",
+  "bad tick 2014-07-31 0.5708 (prev 0.4077) replaced"
  ],
  "ZYAU": [],
  "ZYUS": []
