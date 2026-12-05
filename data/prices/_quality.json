@@ -26,7 +26,7 @@
  ],
  "AIA": [
   "bad tick 2002-10-30 5.189 (prev 1.328) replaced",
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2011: -1.9}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2011: -2.0}"
  ],
  "AINF": [],
  "ALD": [],
@@ -603,7 +603,7 @@
  "JHLO": [],
  "JHPI": [],
  "JHX": [
-  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2013: 2.1, 2021: 1.9}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2013: 2.1, 2021: 2.0}"
  ],
  "JNDQ": [],
  "JPEQ": [],
