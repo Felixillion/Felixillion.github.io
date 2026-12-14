@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "results": {
   "westpac-altitude-qantas-black": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     60000,
@@ -12,7 +12,7 @@
    "status": "match"
   },
   "westpac-altitude-qantas-platinum": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     20000,
@@ -22,20 +22,20 @@
    "status": "match"
   },
   "amex-qantas-ultimate": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [],
    "status": "differs",
    "ended": true
   },
   "amex-qantas-premium": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [],
    "status": "differs"
   },
   "anz-ff-black": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     50000,
@@ -44,7 +44,7 @@
    "status": "match"
   },
   "anz-ff-platinum": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     25000,
@@ -53,27 +53,17 @@
    "status": "match"
   },
   "nab-qantas-signature": {
-   "checked": "2026-12-07",
-   "http": 200,
-   "found": [
-    20000,
-    40000,
-    60000
-   ],
-   "status": "match"
+   "checked": "2026-12-14",
+   "http": 403,
+   "status": "blocked"
   },
   "nab-qantas-premium": {
-   "checked": "2026-12-07",
-   "http": 200,
-   "found": [
-    15000,
-    25000,
-    40000
-   ],
-   "status": "match"
+   "checked": "2026-12-14",
+   "http": 403,
+   "status": "blocked"
   },
   "qantas-money-titanium": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     120000
@@ -81,7 +71,7 @@
    "status": "match"
   },
   "qantas-money-platinum": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     40000,
@@ -90,7 +80,7 @@
    "status": "match"
   },
   "qantas-money-everyday": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     5000
@@ -98,16 +88,12 @@
    "status": "match"
   },
   "mycard-premier-qantas": {
-   "checked": "2026-12-07",
-   "http": 200,
-   "found": [
-    40000,
-    80000
-   ],
-   "status": "match"
+   "checked": "2026-12-14",
+   "http": 403,
+   "status": "blocked"
   },
   "stgeorge-amplify-qantas-signature": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     60000
@@ -115,7 +101,7 @@
    "status": "match"
   },
   "stgeorge-amplify-qantas-platinum": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     30000
@@ -123,7 +109,7 @@
    "status": "match"
   },
   "westpac-altitude-velocity-black": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     60000,
@@ -133,7 +119,7 @@
    "status": "match"
   },
   "westpac-altitude-velocity-platinum": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     20000,
@@ -143,7 +129,7 @@
    "status": "match"
   },
   "virgin-money-high-flyer": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     20000,
@@ -153,7 +139,7 @@
    "status": "match"
   },
   "virgin-money-flyer": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     20000,
@@ -163,38 +149,29 @@
    "status": "match"
   },
   "amex-velocity-platinum": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [],
    "status": "differs"
   },
   "amex-velocity-escape-plus": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [],
    "status": "differs"
   },
   "nab-rewards-velocity": {
-   "checked": "2026-12-07",
-   "http": 200,
-   "found": [
-    40000,
-    80000
-   ],
-   "status": "match"
+   "checked": "2026-12-14",
+   "http": 403,
+   "status": "blocked"
   },
   "nab-rewards-travel-velocity": {
-   "checked": "2026-12-07",
-   "http": 200,
-   "found": [
-    40000,
-    50000,
-    90000
-   ],
-   "status": "match"
+   "checked": "2026-12-14",
+   "http": 403,
+   "status": "blocked"
   },
   "anz-rewards-platinum-velocity": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "http": 200,
    "found": [
     20000,
