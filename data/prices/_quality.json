@@ -40,7 +40,9 @@
  "AMC": [],
  "AMP": [],
  "ANN": [],
- "ANZ": [],
+ "ANZ": [
+  "no data from Yahoo \u2014 delisted, renamed or not on Yahoo"
+ ],
  "APA": [],
  "APE": [],
  "AQLT": [],
@@ -263,7 +265,7 @@
  "FPH": [],
  "FRAR": [],
  "FRGG": [
-  "large distribution 2026-10-14 0.3241 (26% of price) \u2014 kept, please check"
+  "no data from Yahoo \u2014 delisted, renamed or not on Yahoo"
  ],
  "FRW": [],
  "FSCF": [],
@@ -603,7 +605,7 @@
  "JHLO": [],
  "JHPI": [],
  "JHX": [
-  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2013: 2.2, 2021: 2.1}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2013: 2.2, 2021: 2.0}"
  ],
  "JNDQ": [],
  "JPEQ": [],
