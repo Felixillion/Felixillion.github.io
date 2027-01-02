@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26",
+    "lastUpdated": "2027-01-02",
     "sources": [
       "AU_SHARES 1901\u20132024: All Ordinaries Accumulation Index calendar-year returns (Market Index historical returns infographic 2025); later years from VAS adjusted prices by update_etf_data.py. Pre-1980 values are reconstructions.",
       "CASH 1977\u20132025: RBA Table F1 interbank overnight cash rate, annual average. Earlier years approximate.",
@@ -13,7 +13,7 @@
       "All returns in A$ (US_SHARES before 1970 in US$). Past performance does not guarantee future results. Always read the PDS.",
       "Fund prices and distributions for the ETF Tools page: data/prices (weekly, Yahoo Finance via .github/workflows/scripts/fetch_prices.py). 'etfs' here holds only hand-checked fees, sectors and top holdings."
     ],
-    "partialYear": "2026"
+    "partialYear": "2027"
   },
   "assetClassReturns": {
     "AU_SHARES": {
@@ -141,7 +141,8 @@
       "2022": -3.0,
       "2023": 13.0,
       "2024": 11.4,
-      "2025": 10.7
+      "2025": 10.7,
+      "2026": 5.84
     },
     "INTL_SHARES": {
       "1901": 3.0,
@@ -268,7 +269,8 @@
       "2022": -12.23,
       "2023": 24.0,
       "2024": 31.58,
-      "2025": 12.77
+      "2025": 12.77,
+      "2026": 10.53
     },
     "AU_BONDS": {
       "1901": 4.0,
@@ -395,7 +397,8 @@
       "2022": -9.7,
       "2023": 4.8,
       "2024": 2.7,
-      "2025": 3.3
+      "2025": 3.3,
+      "2026": 4.53
     },
     "GLOBAL_BONDS": {
       "1901": 4.0,
@@ -522,7 +525,8 @@
       "2022": -9.94,
       "2023": 2.44,
       "2024": -0.04,
-      "2025": 6.02
+      "2025": 6.02,
+      "2026": 0.77
     },
     "CASH": {
       "1901": 4.5,
@@ -803,7 +807,8 @@
       "2022": -12.56,
       "2023": 25.64,
       "2024": 37.86,
-      "2025": 9.18
+      "2025": 9.18,
+      "2026": 11.29
     },
     "US_SHARES_USD": {
       "1928": 43.81,

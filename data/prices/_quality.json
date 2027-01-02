@@ -1,5 +1,7 @@
 {
- "1GOV": [],
+ "1GOV": [
+  "no data from Yahoo \u2014 delisted, renamed or not on Yahoo"
+ ],
  "28BB": [],
  "29BB": [],
  "30BB": [],
@@ -40,9 +42,7 @@
  "AMC": [],
  "AMP": [],
  "ANN": [],
- "ANZ": [
-  "no data from Yahoo \u2014 delisted, renamed or not on Yahoo"
- ],
+ "ANZ": [],
  "APA": [],
  "APE": [],
  "AQLT": [],
@@ -55,7 +55,9 @@
   "differs from Yahoo adjusted close by >1.5 pts in 5 year(s): {1999: -3.4, 2000: -13.1, 2001: -37.5, 2002: -9.9, 2003: -1.9}"
  ],
  "ARMR": [],
- "ASAO": [],
+ "ASAO": [
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2026: -2.0}"
+ ],
  "ASB": [],
  "ASIA": [],
  "ASUS": [],
@@ -134,7 +136,9 @@
  "CIEM": [],
  "CIIH": [],
  "CIP": [],
- "CISB": [],
+ "CISB": [
+  "too little data"
+ ],
  "CIVH": [],
  "CLDD": [],
  "CLNE": [],
@@ -142,7 +146,7 @@
  "CMM": [],
  "CNEW": [],
  "CNU": [
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -1.8}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -1.9}"
  ],
  "COH": [],
  "COL": [],
@@ -367,7 +371,7 @@
  "IEU": [],
  "IFRA": [],
  "IFT": [
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -1.9}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2012: -2.0}"
  ],
  "IGB": [],
  "IGO": [],
@@ -571,7 +575,9 @@
  "ILU": [],
  "IMD": [],
  "IMLC": [],
- "IMPQ": [],
+ "IMPQ": [
+  "too little data"
+ ],
  "INA": [],
  "INCM": [],
  "INES": [],
@@ -605,7 +611,7 @@
  "JHLO": [],
  "JHPI": [],
  "JHX": [
-  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2013: 2.2, 2021: 2.0}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2013: 2.2, 2021: 2.1}"
  ],
  "JNDQ": [],
  "JPEQ": [],
@@ -624,7 +630,7 @@
   "large distribution 2024-06-28 2.502 (24% of price) \u2014 kept, please check",
   "large distribution 2026-07-02 4.892 (38% of price) \u2014 kept, please check",
   "large distribution 2026-07-03 2.068 (17% of price) \u2014 kept, please check",
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2021: -64.3}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2021: -64.3, 2026: -1.6}"
  ],
  "LNW": [],
  "LNYN": [],
@@ -651,13 +657,13 @@
   "large distribution 2025-06-30 1.307 (18% of price) \u2014 kept, please check",
   "large distribution 2025-07-01 1.309 (22% of price) \u2014 kept, please check",
   "large distribution 2026-06-30 1.156 (16% of price) \u2014 kept, please check",
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2025: -4.6}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2025: -4.6, 2026: -2.7}"
  ],
  "MAH": [],
  "MCCL": [
   "large distribution 2025-06-30 3.13 (16% of price) \u2014 kept, please check",
   "large distribution 2025-07-01 3.13 (19% of price) \u2014 kept, please check",
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2025: -4.0}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2025: -4.0, 2026: -2.1}"
  ],
  "MCGG": [
   "large distribution 2025-07-01 2.415 (17% of price) \u2014 kept, please check",
@@ -688,10 +694,12 @@
  ],
  "MEZ": [
   "distribution 2015-09-28 11.65 is 600% of price \u2014 dropped as a data error",
-  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2014: -2.3, 2015: 129.2}"
+  "differs from Yahoo adjusted close by >1.5 pts in 2 year(s): {2014: -2.4, 2015: 129.1}"
  ],
  "MFF": [],
- "MFOA": [],
+ "MFOA": [
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2026: -1.6}"
+ ],
  "MGR": [],
  "MHOT": [
   "large distribution 2026-07-01 20.54 (17% of price) \u2014 kept, please check"
@@ -727,7 +735,8 @@
  "MQIO": [],
  "MQSD": [],
  "MQWS": [
-  "large distribution 2025-07-01 1.937 (22% of price) \u2014 kept, please check"
+  "large distribution 2025-07-01 1.937 (22% of price) \u2014 kept, please check",
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2026: -1.9}"
  ],
  "MQXS": [],
  "MQYM": [],
@@ -912,7 +921,7 @@
  "SOL": [],
  "SPHX": [],
  "SPK": [
-  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2014: -1.7}"
+  "differs from Yahoo adjusted close by >1.5 pts in 1 year(s): {2014: -1.8}"
  ],
  "SPY": [],
  "SRG": [],
@@ -1022,7 +1031,9 @@
  "VAF": [],
  "VAP": [],
  "VAS": [],
- "VAU": [],
+ "VAU": [
+  "too little data"
+ ],
  "VBAL": [],
  "VBLD": [],
  "VBND": [],
@@ -1057,7 +1068,9 @@
  "VLUE": [
   "large distribution 2026-07-01 6.65 (18% of price) \u2014 kept, please check"
  ],
- "VMIN": [],
+ "VMIN": [
+  "too little data"
+ ],
  "VNGS": [],
  "VNT": [],
  "VOLT": [],
